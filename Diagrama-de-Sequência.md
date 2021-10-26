@@ -1,0 +1,1 @@
+(![](https://raw.githubusercontent.com/LuizFelipedeOliveira/Projeto-de-Software-1/main/sequencia_inicial.png))
