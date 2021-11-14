@@ -1,1 +1,1 @@
-![](file:///C:/Users/Luiz/OneDrive/Documentos/GitHub/Projeto-de-Software/Diagrama_de_Sequ%C3%AAncia.png)
+(![](https://raw.githubusercontent.com/LuizFelipedeOliveira/Projeto-de-Software-1/main/Diagrama_de_Sequência.png))
