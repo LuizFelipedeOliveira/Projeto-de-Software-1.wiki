@@ -1,0 +1,1 @@
+![](file:///C:/Users/Luiz/OneDrive/Documentos/GitHub/Projeto-de-Software/Diagrama_de_Sequ%C3%AAncia.png)
