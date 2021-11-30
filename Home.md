@@ -1,1 +1,5 @@
-Welcome to the Projeto-de-Software-1 wiki!
+Definição do Tema do Projeto
+Esquema de compra em um site de Supermercado Online, onde o
+cliente cadastrado acessa o catálogo de produtos do mercado,
+adiciona os produtosno carrinho, faz o pagamento, e o
+Supermecado Online realiza a entregados produtos.
